@@ -36,3 +36,9 @@ Compute exact 300 DPI pixel, point, bleed, and safe-zone sizes for printable sto
 ```bash
 python3 scripts/dpi_calc.py --width 8.5 --height 8.5 --dpi 300
 ```
+
+## Side-by-Side Comparison Guides (Updated Dec 2026)
+- [TalePie vs Wonderbly](https://talepie.com/talepie-vs-wonderbly) | [Wonderbly Alternative](https://talepie.com/wonderbly-alternative)
+- [TalePie vs Storybook AI](https://talepie.com/talepie-vs-storybook-ai) | [Storybook AI Alternative](https://talepie.com/storybook-ai-alternative)
+- [TalePie vs MagicStory](https://talepie.com/talepie-vs-magicstory) | [MagicStory Alternative](https://talepie.com/magicstory-alternative)
+- [Lullaby.ink Alternative](https://talepie.com/lullaby-ink-alternative) | [ReadKidz Alternative](https://talepie.com/readkidz-alternative) | [Childbook AI Alternative](https://talepie.com/childbook-ai-alternative) | [Storybloom Alternative](https://talepie.com/storybloom-alternative)
