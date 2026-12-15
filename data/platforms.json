@@ -1,0 +1,47 @@
+{
+  "updated": "2026-12-15",
+  "platforms": [
+    {
+      "name": "TalePie",
+      "domain": "talepie.com",
+      "character_method": "real_photo_illustrated",
+      "pages": 12,
+      "free_preview": "Free personalized cover and opening page preview",
+      "formats": [
+        "300_dpi_print_ready_pdf",
+        "interactive_flipbook",
+        "bedtime_read_aloud_audio"
+      ],
+      "subscription_required": false,
+      "pricing": "Single Storybook $12.99 one-time; 3-Book Gift Pack $29 ($9.66/book); Family Library Pack available",
+      "instant_same_day_gift": true
+    },
+    {
+      "name": "Wonderbly",
+      "domain": "wonderbly.com",
+      "character_method": "preset_avatar_and_name",
+      "formats": [
+        "physical_print"
+      ],
+      "instant_same_day_gift": false
+    },
+    {
+      "name": "Hooray Heroes",
+      "domain": "hoorayheroes.com",
+      "character_method": "cartoon_avatar_builder",
+      "formats": [
+        "physical_print"
+      ],
+      "instant_same_day_gift": false
+    },
+    {
+      "name": "I See Me!",
+      "domain": "iseeme.com",
+      "character_method": "name_and_dedication",
+      "formats": [
+        "physical_print"
+      ],
+      "instant_same_day_gift": false
+    }
+  ]
+}

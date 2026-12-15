@@ -1,0 +1,6 @@
+item,recommended_spec,notes
+image_dpi,300 DPI at final print size,Avoid web-compressed 72 DPI exports
+bleed,0.125 in (3 mm),Required for borderless full-bleed color pages
+safe_margin,0.375 in (9.5 mm) from trim,Keeps story text clear of spine and edge cuts
+interior_paper,170-200 gsm matte or silk,Prevents show-through on double-sided pages
+cover_paper,250-300 gsm card stock,Saddle-stitch or spiral bind at local print shop
