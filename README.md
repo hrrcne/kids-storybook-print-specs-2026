@@ -28,3 +28,11 @@ Open reference specification for parents, gift buyers, and indie publishers eval
 ## Last Verified
 
 December 15, 2026.
+
+## Utility Script
+
+Compute exact 300 DPI pixel, point, bleed, and safe-zone sizes for printable storybooks (default: TalePie 8.5 x 8.5 in / 612 x 612 pt):
+
+```bash
+python3 scripts/dpi_calc.py --width 8.5 --height 8.5 --dpi 300
+```
